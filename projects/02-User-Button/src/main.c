@@ -19,7 +19,7 @@
 
 // User Button
 #define USER_BUTTON             GPIO_MODER_MODE13
-#define USER_BUTTON_MODE_1      GPIO_MODER_MODE13_1  /* Mode 1 is (01) bits in the PIN position */
+#define USER_BUTTON_MODE_1      GPIO_MODER_MODE13_1  /* Mode 1 is (10) bits in the PIN position */
 #define DELAY_CYCLES            150000
 
 int main(void) {
@@ -59,7 +59,7 @@ int main(void) {
 
 
     // The position is the same as MODER register and
-    // the pull down mode is (01)
+    // the pull down mode is (10)
     GPIOC->PUPDR |=  (USER_BUTTON_MODE_1);
 
     while(1) {
