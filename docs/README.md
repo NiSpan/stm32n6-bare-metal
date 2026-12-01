@@ -23,6 +23,7 @@ The code for the notes is in (the link does not work on local Obsidian view) [`p
 | 10 | [Loading and debugging](<10 - Loading and debugging.md>) |
 | 11 | [Make and CMake](<11 - Make and CMake.md>) |
 | 12 | [Blinky program](<12 - Blinky Program.md>) |
+| 13 | [User button](<13 - User Button.md>) |
 
 ## My setup
 
