@@ -6,10 +6,12 @@ References: [GCC Arm options](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.htm
 
 ## The toolchain
 
-The toolchain is in the Docker container ([00.1 - Docker](<00.1 - Docker.md>)):
+The toolchain is in the Docker container. Start Compose from the repository root, then enter the Blink example inside the container. The commands in this note use paths relative to that example. [Docker setup](<00.1 - Docker.md>)
 
 ```sh
 docker compose run --rm stm32-dev
+# Inside the container
+cd projects/01-intro-blink
 ```
 
 ```

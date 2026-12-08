@@ -17,16 +17,17 @@ Only one program can use the ST-LINK at a time, so STM32CubeProgrammer must not 
 
 ## Starting OpenOCD
 
-Terminal 1, from the project folder. `--name` gives the container a fixed name so a second terminal can join it:
+In terminal 1, run Compose from the repository root. `--name` gives the container a fixed name so a second terminal can join it.
 
 ```sh
 sudo systemctl start docker
 docker compose run --rm --name stm32-gdb stm32-dev
 ```
 
-Inside the container:
+Inside the container, enter the Blink example and start OpenOCD.
 
 ```sh
+cd projects/01-intro-blink
 openocd
 ```
 

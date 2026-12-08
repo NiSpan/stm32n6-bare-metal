@@ -4,12 +4,19 @@ Bring-up of the STM32N657 from nothing: startup code, linker script, trimmed CMS
 
 ## Build
 
-From this folder:
+From the repository root, build the shared image and start a shell.
 
 ```sh
-docker compose build                                  # once, builds the toolchain image
-docker compose run --rm stm32-dev cmake -S . -B build
-docker compose run --rm stm32-dev cmake --build build
+docker compose build  # once for all examples
+docker compose run --rm stm32-dev
 ```
 
-Output: `build/app.elf`.
+Inside the container, enter this example and build it.
+
+```sh
+cd projects/01-intro-blink
+cmake -S . -B build
+cmake --build build
+```
+
+The output is `build/app.elf` in this example.

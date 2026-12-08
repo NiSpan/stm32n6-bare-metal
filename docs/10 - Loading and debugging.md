@@ -4,17 +4,21 @@ The setup is the same as in [04](<04 - Exploring with GDB.md>): OpenOCD in one t
 
 ## Loading
 
-Terminal 1:
+In terminal 1, run Compose from the repository root. Inside the container, enter the example you built so OpenOCD can find its `openocd.cfg`. The commands below use Blink.
 
 ```sh
 docker compose run --rm --name stm32-gdb stm32-dev
+# Inside the container
+cd projects/01-intro-blink
 openocd
 ```
 
-Terminal 2, this time with the ELF file:
+In terminal 2, join the same container and enter the same example directory to load its ELF file.
 
 ```sh
 docker exec -it stm32-gdb bash
+# Inside the container
+cd projects/01-intro-blink
 gdb-multiarch build/app.elf
 ```
 

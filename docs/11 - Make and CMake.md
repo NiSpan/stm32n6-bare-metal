@@ -203,7 +203,7 @@ target_link_options(app PRIVATE
 
 ### Configure and build
 
-Inside the container, two steps:
+Start the container from the repository root as in [09](<09 - Cross compiling.md#the-toolchain>). Inside the container, enter `projects/01-intro-blink` and run the two CMake commands.
 
 ```sh
 cmake -S . -B build      # configure: generate build/Makefile
